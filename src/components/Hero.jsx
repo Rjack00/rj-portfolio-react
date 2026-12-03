@@ -3,7 +3,7 @@ import './Hero.css'
 function Hero() {
   return (
     <section id="welcome-section">
-      <h1 id="welcome-title">Robert Jackson</h1>
+      <h1 id="welcome-title">Rjack</h1>
       <div className="rob-details-wrapper">
         <hr className="intro-hr" />
         <h2 className="rob-details rob-details-title">
